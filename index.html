@@ -475,7 +475,7 @@
   /* GROUP CARDS */
   .groups-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 10px;
   }
 
@@ -540,7 +540,7 @@
 
   <!-- HEADER -->
   <div class="header">
-    <div class="header-tag">Talent Mobility Kata</div>
+    <div class="header-tag">Talent Mobility Kata #2</div>
     <h1>Prompt Engineering Battle</h1>
     <p>Over the next 45 minutes, you'll put your prompt engineering skills to the ultimate test: auditing an immigration vendor invoice!</p>
     <p style="margin-top:10px;">Your task is to work in a group and engineer a prompt capable of identifying all mistakes and inconsistencies in the invoice provided.</p>
@@ -562,9 +562,9 @@
           <div class="group-animal">🐼</div>
           <div class="group-name">Pandas</div>
           <ul class="group-members">
-            <li>Olga Bobin</li>
             <li>Darya Saukina</li>
-            <li>Margot Ramirez</li>
+            <li>Dmytro Kostiuchenko</li>
+            <li>Agnieszka Benet</li>
           </ul>
         </div>
 
@@ -572,7 +572,7 @@
           <div class="group-animal">🦊</div>
           <div class="group-name">Foxes</div>
           <ul class="group-members">
-            <li>Dmytro Kostiuchenko</li>
+            <li>Tatiana Borodatch</li>
             <li>Tetiana Stupakova</li>
             <li>Joanna Klimaszewska</li>
           </ul>
@@ -582,9 +582,9 @@
           <div class="group-animal">🦉</div>
           <div class="group-name">Owls</div>
           <ul class="group-members">
-            <li>Alena Pishch</li>
-            <li>Iryna Romanenko</li>
             <li>Natalya Savina</li>
+            <li>Iryna Romanenko</li>
+            <li>Yuliya Glebova</li>
           </ul>
         </div>
 
@@ -592,18 +592,8 @@
           <div class="group-animal">🐬</div>
           <div class="group-name">Dolphins</div>
           <ul class="group-members">
+            <li>Alena Pishch</li>
             <li>Tetiana Kovalchuk</li>
-            <li>Tatiana Borodatch</li>
-            <li>Agnieszka Benet</li>
-          </ul>
-        </div>
-
-        <div class="group-card">
-          <div class="group-animal">🐧</div>
-          <div class="group-name">Penguins</div>
-          <ul class="group-members">
-            <li>Ekaterina Yurchenko</li>
-            <li>Yuliya Glebova</li>
             <li>Darya Mikhalchuk</li>
           </ul>
         </div>
@@ -694,6 +684,13 @@
           <p><strong>No shortcuts</strong>Find meaningful mistakes only. Typos and minor formatting differences don't count — focus on financial and factual errors.</p>
         </div>
 
+        <div class="rule-item">
+          <div class="rule-icon">
+            <svg viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="4.5" stroke="#5b4de8" stroke-width="1.2"/><path d="M6 3v3l2 2" stroke="#5b4de8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p><strong>Adhere to the timing</strong>Total 45 minutes: up to 30 minutes for group work and the remaining 15 minutes for review and correct answers.</p>
+        </div>
+
       </div>
     </div>
   </div>
@@ -705,8 +702,7 @@
       <div class="section-title">Engineer your prompt</div>
     </div>
     <div class="section-body">
-      <p style="font-size:13.5px; color:var(--ink-soft); margin-bottom:8px;">Start working on your prompt. Your first one is rarely your best :) Run it, check the output, improve it, and run it again.</p>
-      <p style="font-size:13.5px; color:var(--ink-soft); margin-bottom:16px;">Use the tips below to make your prompt as strong and effective as possible.</p>
+      <p style="font-size:13.5px; color:var(--ink-soft); margin-bottom:16px;">Start working in the group on your prompt. Use the tips below to make your prompt as strong and effective as possible.</p>
 
       <div class="tips-list">
 
@@ -730,33 +726,11 @@
           <div>
             <p class="tip-title">Tell it exactly what to check</p>
             <p class="tip-desc">Don't assume the model will figure it out. List every area explicitly.</p>
-            <ul class="tip-checklist">
-              <li><strong>Headcount</strong> — match each invoiced employee/dependent count against the relocation list</li>
-              <li><strong>Rates</strong> — verify each charged rate matches the agreed fee schedule</li>
-              <li><strong>Service Types</strong> — confirm each billed service exists in the fee schedule and the correct category was applied</li>
-              <li><strong>Arithmetic</strong> — recalculate line items, subtotals, and grand total</li>
-              <li><strong>Duplicates</strong> — flag any employee, dependent, or service billed twice</li>
-              <li><strong>Parties &amp; Jurisdiction</strong> — verify that entities, countries, and destinations are consistent across all documents</li>
-              <li><strong>Other</strong> — any dates, references, or other inconsistencies</li>
-            </ul>
+
           </div>
         </div>
 
-        <div class="tip-item">
-        <div class="tip-num">
-          <!-- layout / format icon -->
-          <svg viewBox="0 0 12 12" fill="none"><rect x="1.5" y="1.5" width="9" height="9" rx="1.5" stroke="#5b4de8" stroke-width="1.2"/><path d="M1.5 4.5h9" stroke="#5b4de8" stroke-width="1.2"/><path d="M4.5 4.5v6" stroke="#5b4de8" stroke-width="1.2"/></svg>
-        </div>
-          <div>
-            <p class="tip-title">Ask for a specific output format</p>
-            <p class="tip-desc">If you don't specify, the model decides — and it may be hard to read. Ask for the following output format:</p>
-            <ul style="padding-left:18px; display:flex; flex-direction:column; gap:6px; margin-top:8px;">
-              <li style="font-size:13px; color:var(--ink-soft);"><strong style="color:var(--ink);">Summary</strong> — total issues found</li>
-              <li style="font-size:13px; color:var(--ink-soft);"><strong style="color:var(--ink);">Critical Issues</strong> — table: # | Issue | Invoice Says | Should Be</li>
-              <li style="font-size:13px; color:var(--ink-soft);"><strong style="color:var(--ink);">Needs Clarification</strong></li>
-            </ul>
-          </div>
-        </div>
+
 
         <div class="tip-item">
         <div class="tip-num">
@@ -781,10 +755,13 @@
   <div class="section">
     <div class="section-header">
       <div class="section-num">5</div>
-      <div class="section-title">Share your result</div>
+      <div class="section-title">Announce when you finish</div>
     </div>
     <div class="section-body">
-      <p style="font-size:13.5px; color:var(--ink-soft);">Place your final prompt and the AI-generated output on the Miro board in the designated section. Once you're done, let everyone know by saying it out loud.</p>
+      <p style="font-size:13.5px; color:var(--ink-soft); margin-bottom:16px;">Once your group is done, post the total number of mistakes found on the Miro board in your designated section — just the number — and announce out loud that you're ready. The organizers will come over to check your findings.</p>
+      <div class="prompt-intro" style="margin-bottom:0;">
+        <strong>And one more thing:</strong> save your final prompt! The best ones will be added to the Talent Mobility prompt library to help coordinators in their day-to-day work :)
+      </div>
     </div>
   </div>
 
@@ -795,13 +772,7 @@
       <div class="section-title">Who wins?</div>
     </div>
     <div class="section-body">
-      <p style="font-size:13.5px; color:var(--ink-soft); margin-bottom:12px;">The group that finds all meaningful mistakes in the shortest time wins. In case of a tie, the quality of the prompt will be the deciding factor.</p>
-      <p style="font-size:13px; font-weight:600; color:var(--ink); margin-bottom:8px;">The winning criteria:</p>
-      <ul style="padding-left:18px; display:flex; flex-direction:column; gap:4px;">
-        <li style="font-size:13.5px; color:var(--ink-soft);">All meaningful mistakes found</li>
-        <li style="font-size:13.5px; color:var(--ink-soft);">Less time spent</li>
-        <li style="font-size:13.5px; color:var(--ink-soft);">Quality and clarity of the prompt</li>
-      </ul>
+      <p style="font-size:13.5px; color:var(--ink-soft);">The group that finds all meaningful mistakes in the shortest time wins — the final call is made by the organizers, so all complaints go their way!</p>
     </div>
   </div>
 
